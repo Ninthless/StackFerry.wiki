@@ -1,0 +1,1 @@
+文档对应 StackFerry 1.0.9。[Releases](https://github.com/Ninthless/StackFerry/releases/latest) · [Issues](https://github.com/Ninthless/StackFerry/issues/new) · [许可证 GPL-3.0](https://github.com/Ninthless/StackFerry/blob/electron/LICENSE)
